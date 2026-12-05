@@ -4198,6 +4198,11 @@
   - Year: 2025
   - Publication: [Blog - SYNTHETIC-2 Release: Four Million Collaboratively Generated Reasoning Traces](https://www.primeintellect.ai/blog/synthetic-2-release) (2025-07-10)
 
+- HPLT v2 Monolingual Reference Models
+  - Year: 2025
+  - Publication: [Blog - HPLT v2 Monolingual Reference Models](https://openeurollm.eu/blog/hplt-oellm-38-reference-models) (2025-07-17)
+  - Model weights: [HuggingFace models](https://huggingface.co/collections/HPLT/hplt-20-monolingual-reference-models-683047c3e47e16c2a5bb25af)
+
 - Neighborhood Adaptive Block-Level Attention (NABLA)
   - Year: 2025
   - Publication: [$\nabla$NABLA: Neighborhood Adaptive Block-Level Attention](https://arxiv.org/abs/2507.13546) (2025-07-17)
@@ -4268,6 +4273,12 @@
   - Year: 2025
   - Publication: [Set Block Decoding is a Language Model Inference Accelerator](https://arxiv.org/abs/2509.04185) (2025-09-04)
 
+- open-sci-ref 0.01
+  - Year: 2025
+  - Publication: [Open-sci-ref-0.01: open and reproducible reference baselines for language model and dataset comparison](https://arxiv.org/abs/2509.09009) (2025-09-10)
+  - Code: [GitHub](https://github.com/LAION-AI/open-sci-ref-0.01)
+  - Model weights: [HuggingFace models](https://huggingface.co/collections/open-sci/open-sci-ref-001-685905e598be658fbcebff4f)
+
 - Tongyi DeepResearch-30B-A3B
   - Year: 2025
   - Publication: [Blog - Tongyi DeepResearch-30B-A3B](https://tongyi-agent.github.io/blog/introducing-tongyi-deep-research/) (2025-09-16)
@@ -4332,6 +4343,12 @@
 - Elastic-Cache
   - Year: 2025
   - Publication: [Attention Is All You Need for KV Cache in Diffusion LLMs](https://arxiv.org/abs/2510.14973) (2025-10-16)
+
+- MiniMax M2
+  - Year: 2025
+  - Publication: [Blog - MiniMax M2](https://www.minimax.io/news/minimax-m2) (2025-10-27)
+  - Code: [GitHub](https://github.com/MiniMax-AI/MiniMax-M2)
+  - Model weights: [HuggingFace models](https://huggingface.co/MiniMaxAI/MiniMax-M2)
 
 - Ouro
   - Year: 2025
@@ -4445,6 +4462,12 @@
   - Code: [GitHub](https://github.com/zai-org/GLM-4.7)
   - Model weights: [HuggingFace models](https://huggingface.co/zai-org/GLM-4.7)
 
+- MiniMax M2.1
+  - Year: 2025
+  - Publication: [Blog - MiniMax M2.1](https://www.minimax.io/news/minimax-m21) (2025-12-23)
+  - Code: [GitHub](https://github.com/MiniMax-AI/MiniMax-M2.1)
+  - Model weights: [HuggingFace models](https://huggingface.co/MiniMaxAI/MiniMax-M2.1)
+
 - Recursive Language Models (RLM)
   - Year: 2025
   - Publication: [Recursive Language Models](https://arxiv.org/abs/2512.24601) (2025-12-31)
@@ -4509,6 +4532,12 @@
   - Publication: [Step 3.5 Flash: Open Frontier-Level Intelligence with 11B Active Parameters](https://arxiv.org/abs/2602.10604) (2026-02-11)
   - Code: [GitHub](https://github.com/stepfun-ai/Step-3.5-Flash)
   - Model weights: [HuggingFace models](https://huggingface.co/collections/stepfun-ai/step-35-flash)
+
+- MiniMax M2.5
+  - Year: 2026
+  - Publication: [Blog - MiniMax M2.5](https://www.minimax.io/news/minimax-m25) (2026-02-12)
+  - Code: [GitHub](https://github.com/MiniMax-AI/MiniMax-M2.5)
+  - Model weights: [HuggingFace models](https://huggingface.co/MiniMaxAI/MiniMax-M2.5)
 
 - Nanbeige4.1-3B
   - Year: 2026
@@ -4963,3 +4992,14 @@
 - GLM-5.4
   - Year: 2026
   - Publication: [Blog - GLM-5.4](https://z.ai/blog/glm-5.4) (2026-11-23)
+
+- Prelude 9B
+  - Year: 2026
+  - Publication: [Blog - Prelude 9B](https://openeurollm.eu/blog/prelude-announcement) (2026-12-02)
+  - Code: [GitHub](https://github.com/OpenEuroLLM/oellm-autoexp)
+  - Model weights: [HuggingFace models](https://huggingface.co/openeurollm/prelude-base)
+
+- MiniMax M4
+  - Year: 2026
+  - Publication: [Blog - MiniMax M4](https://www.minimax.io/blog/m4) (2026-12-03)
+  - Code: [GitHub](https://github.com/MiniMax-AI/MiniMax-M4)

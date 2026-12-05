@@ -13422,6 +13422,22 @@
         "manual_validated": false
     },
     {
+        "name": "HPLT v2 Monolingual Reference Models",
+        "year": 2025,
+        "publication": {
+            "title": "Blog - HPLT v2 Monolingual Reference Models",
+            "url": "https://openeurollm.eu/blog/hplt-oellm-38-reference-models",
+            "date_create": "2025-07-17"
+        },
+        "video": null,
+        "code": null,
+        "weights": {
+            "title": "HuggingFace models",
+            "url": "https://huggingface.co/collections/HPLT/hplt-20-monolingual-reference-models-683047c3e47e16c2a5bb25af"
+        },
+        "manual_validated": false
+    },
+    {
         "name": "Neighborhood Adaptive Block-Level Attention (NABLA)",
         "year": 2025,
         "publication": {
@@ -13645,6 +13661,25 @@
         "manual_validated": false
     },
     {
+        "name": "open-sci-ref 0.01",
+        "year": 2025,
+        "publication": {
+            "title": "Open-sci-ref-0.01: open and reproducible reference baselines for language model and dataset comparison",
+            "url": "https://arxiv.org/abs/2509.09009",
+            "date_create": "2025-09-10"
+        },
+        "video": null,
+        "code": {
+            "title": "GitHub",
+            "url": "https://github.com/LAION-AI/open-sci-ref-0.01"
+        },
+        "weights": {
+            "title": "HuggingFace models",
+            "url": "https://huggingface.co/collections/open-sci/open-sci-ref-001-685905e598be658fbcebff4f"
+        },
+        "manual_validated": false
+    },
+    {
         "name": "Tongyi DeepResearch-30B-A3B",
         "year": 2025,
         "publication": {
@@ -13850,6 +13885,25 @@
         "video": null,
         "code": null,
         "weights": null,
+        "manual_validated": false
+    },
+    {
+        "name": "MiniMax M2",
+        "year": 2025,
+        "publication": {
+            "title": "Blog - MiniMax M2",
+            "url": "https://www.minimax.io/news/minimax-m2",
+            "date_create": "2025-10-27"
+        },
+        "video": null,
+        "code": {
+            "title": "GitHub",
+            "url": "https://github.com/MiniMax-AI/MiniMax-M2"
+        },
+        "weights": {
+            "title": "HuggingFace models",
+            "url": "https://huggingface.co/MiniMaxAI/MiniMax-M2"
+        },
         "manual_validated": false
     },
     {
@@ -14210,6 +14264,25 @@
         "manual_validated": false
     },
     {
+        "name": "MiniMax M2.1",
+        "year": 2025,
+        "publication": {
+            "title": "Blog - MiniMax M2.1",
+            "url": "https://www.minimax.io/news/minimax-m21",
+            "date_create": "2025-12-23"
+        },
+        "video": null,
+        "code": {
+            "title": "GitHub",
+            "url": "https://github.com/MiniMax-AI/MiniMax-M2.1"
+        },
+        "weights": {
+            "title": "HuggingFace models",
+            "url": "https://huggingface.co/MiniMaxAI/MiniMax-M2.1"
+        },
+        "manual_validated": false
+    },
+    {
         "name": "Recursive Language Models (RLM)",
         "year": 2025,
         "publication": {
@@ -14413,6 +14486,25 @@
         "weights": {
             "title": "HuggingFace models",
             "url": "https://huggingface.co/collections/stepfun-ai/step-35-flash"
+        },
+        "manual_validated": false
+    },
+    {
+        "name": "MiniMax M2.5",
+        "year": 2026,
+        "publication": {
+            "title": "Blog - MiniMax M2.5",
+            "url": "https://www.minimax.io/news/minimax-m25",
+            "date_create": "2026-02-12"
+        },
+        "video": null,
+        "code": {
+            "title": "GitHub",
+            "url": "https://github.com/MiniMax-AI/MiniMax-M2.5"
+        },
+        "weights": {
+            "title": "HuggingFace models",
+            "url": "https://huggingface.co/MiniMaxAI/MiniMax-M2.5"
         },
         "manual_validated": false
     },
@@ -15869,6 +15961,41 @@
         },
         "video": null,
         "code": null,
+        "weights": null,
+        "manual_validated": false
+    },
+    {
+        "name": "Prelude 9B",
+        "year": 2026,
+        "publication": {
+            "title": "Blog - Prelude 9B",
+            "url": "https://openeurollm.eu/blog/prelude-announcement",
+            "date_create": "2026-12-02"
+        },
+        "video": null,
+        "code": {
+            "title": "GitHub",
+            "url": "https://github.com/OpenEuroLLM/oellm-autoexp"
+        },
+        "weights": {
+            "title": "HuggingFace models",
+            "url": "https://huggingface.co/openeurollm/prelude-base"
+        },
+        "manual_validated": false
+    },
+    {
+        "name": "MiniMax M4",
+        "year": 2026,
+        "publication": {
+            "title": "Blog - MiniMax M4",
+            "url": "https://www.minimax.io/blog/m4",
+            "date_create": "2026-12-03"
+        },
+        "video": null,
+        "code": {
+            "title": "GitHub",
+            "url": "https://github.com/MiniMax-AI/MiniMax-M4"
+        },
         "weights": null,
         "manual_validated": false
     }
