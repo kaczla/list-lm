@@ -156,6 +156,7 @@
 - [mup](https://github.com/microsoft/mup) - Maximal Update Parametrization (μP) and Hyperparameter Transfer (μTransfer): Tensor Programs V: Tuning Large Neural Networks via Zero-Shot Hyperparameter Transfer
 - [nanoAhaMoment](https://github.com/McGill-NLP/nano-aha-moment) - Single-file reinforcement learning library for full-parameter tuning of LLMs on a single GPU.
 - [nanochat](https://github.com/karpathy/nanochat) - Minimalist framework for training GPT-2 capability models on single GPU nodes.
+- [Nanocode](https://github.com/nanocodexyz/nanocode) - Open-source Rust harness for durable AI coding agents, compiled to TypeScript/WASM, that runs on top of frontier models.
 - [nebullvm](https://github.com/nebuly-ai/nebullvm) - Nebullvm is an ecosystem of plug and play modules to optimize the performances of your AI systems. The optimization modules are stack-agnostic and work with any library. They are designed to be easily integrated into your system, providing a quick and seamless boost to its performance. Simply plug and play to start realizing the benefits of optimized performance right away.
 - [NEFTune](https://github.com/neelsjain/NEFTune) - Noisy Embedding Instruction Fine Tuning (NEFTune) add random noise to the embedding vectors of the training data during the forward pass of fine-tuning.
 - [OctoPack](https://github.com/bigcode-project/octopack) - OctoPack: Instruction Tuning Code Large Language Models

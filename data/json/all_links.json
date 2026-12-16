@@ -1974,6 +1974,13 @@
         "manual_validated": false
     },
     {
+        "name": "Nanocode",
+        "description": "Open-source Rust harness for durable AI coding agents, compiled to TypeScript/WASM, that runs on top of frontier models.",
+        "url": "https://github.com/nanocodexyz/nanocode",
+        "link_type": "Utils links",
+        "manual_validated": false
+    },
+    {
         "name": "nanoGPT",
         "description": "The simplest, fastest repository for training/finetuning medium-sized GPTs.",
         "url": "https://github.com/karpathy/nanoGPT",
