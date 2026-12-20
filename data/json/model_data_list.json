@@ -12130,6 +12130,25 @@
         "manual_validated": false
     },
     {
+        "name": "Huginn",
+        "year": 2025,
+        "publication": {
+            "title": "Scaling up Test-Time Compute with Latent Reasoning: A Recurrent Depth Approach",
+            "url": "https://arxiv.org/abs/2502.05171",
+            "date_create": "2025-02-07"
+        },
+        "video": null,
+        "code": {
+            "title": "GitHub",
+            "url": "https://github.com/seal-rg/recurrent-pretraining"
+        },
+        "weights": {
+            "title": "HuggingFace models",
+            "url": "https://huggingface.co/tomg-group-umd/huginn-0125"
+        },
+        "manual_validated": false
+    },
+    {
         "name": "TransMLA",
         "year": 2025,
         "publication": {
@@ -12212,6 +12231,19 @@
         "publication": {
             "title": "Blog - Claude 3.7 Sonnet",
             "url": "https://www.anthropic.com/news/claude-3-7-sonnet",
+            "date_create": "2025-02-24"
+        },
+        "video": null,
+        "code": null,
+        "weights": null,
+        "manual_validated": false
+    },
+    {
+        "name": "Looped Transformers (Latent Thoughts)",
+        "year": 2025,
+        "publication": {
+            "title": "Reasoning with Latent Thoughts: On the Power of Looped Transformers",
+            "url": "https://arxiv.org/abs/2502.17416",
             "date_create": "2025-02-24"
         },
         "video": null,
@@ -13233,6 +13265,19 @@
         "manual_validated": false
     },
     {
+        "name": "Virtual Logic Depth (VLD)",
+        "year": 2025,
+        "publication": {
+            "title": "Beyond Parameters: Exploring Virtual Logic Depth for Scaling Laws",
+            "url": "https://arxiv.org/abs/2506.18233",
+            "date_create": "2025-06-23"
+        },
+        "video": null,
+        "code": null,
+        "weights": null,
+        "manual_validated": false
+    },
+    {
         "name": "DiffuCoder",
         "year": 2025,
         "publication": {
@@ -13418,6 +13463,22 @@
         },
         "video": null,
         "code": null,
+        "weights": null,
+        "manual_validated": false
+    },
+    {
+        "name": "Mixture-of-Recursions (MoR)",
+        "year": 2025,
+        "publication": {
+            "title": "Mixture-of-Recursions: Learning Dynamic Recursive Depths for Adaptive Token-Level Computation",
+            "url": "https://arxiv.org/abs/2507.10524",
+            "date_create": "2025-07-14"
+        },
+        "video": null,
+        "code": {
+            "title": "GitHub",
+            "url": "https://github.com/raymin0223/mixture_of_recursions"
+        },
         "weights": null,
         "manual_validated": false
     },
@@ -14834,6 +14895,22 @@
         "manual_validated": false
     },
     {
+        "name": "Qwen3.6-35B-A3B",
+        "year": 2026,
+        "publication": {
+            "title": "Blog - Qwen3.6-35B-A3B",
+            "url": "https://www.alibabacloud.com/blog/603043",
+            "date_create": "2026-04-15"
+        },
+        "video": null,
+        "code": null,
+        "weights": {
+            "title": "HuggingFace models",
+            "url": "https://huggingface.co/Qwen/Qwen3.6-35B-A3B"
+        },
+        "manual_validated": false
+    },
+    {
         "name": "Ternary Bonsai",
         "year": 2026,
         "publication": {
@@ -15109,6 +15186,22 @@
         "manual_validated": false
     },
     {
+        "name": "Looped Transformers with parallel supervision on latents (LOTUS)",
+        "year": 2026,
+        "publication": {
+            "title": "Bridging the Gap Between Latent and Explicit Reasoning with Looped Transformers",
+            "url": "https://arxiv.org/abs/2606.31779",
+            "date_create": "2026-06-30"
+        },
+        "video": null,
+        "code": {
+            "title": "GitHub",
+            "url": "https://github.com/yingfan-bot/lotus"
+        },
+        "weights": null,
+        "manual_validated": false
+    },
+    {
         "name": "Hy3",
         "year": 2026,
         "publication": {
@@ -15263,6 +15356,22 @@
         "video": null,
         "code": null,
         "weights": null,
+        "manual_validated": false
+    },
+    {
+        "name": "Nanbeige4.2-3B",
+        "year": 2026,
+        "publication": {
+            "title": "Nanbeige4.2-3B: Unlocking Agentic Capabilities in a Compact Model",
+            "url": "https://arxiv.org/abs/2607.22083",
+            "date_create": "2026-07-24"
+        },
+        "video": null,
+        "code": null,
+        "weights": {
+            "title": "HuggingFace models",
+            "url": "https://huggingface.co/Nanbeige/Nanbeige4.2-3B"
+        },
         "manual_validated": false
     },
     {
@@ -15526,6 +15635,38 @@
         "publication": {
             "title": "Introducing Claude Fable 5.1 and Claude Mythos 5.1",
             "url": "https://www.anthropic.com/claude-fable-and-mythos-5-1",
+            "date_create": "2026-09-01"
+        },
+        "video": null,
+        "code": null,
+        "weights": null,
+        "manual_validated": false
+    },
+    {
+        "name": "Instella-MoE",
+        "year": 2026,
+        "publication": {
+            "title": "Instella-MoE Technical Report",
+            "url": "https://arxiv.org/abs/2609.00791",
+            "date_create": "2026-09-01"
+        },
+        "video": null,
+        "code": {
+            "title": "GitHub",
+            "url": "https://github.com/AMD-AGI/Instella-MoE"
+        },
+        "weights": {
+            "title": "HuggingFace models",
+            "url": "https://huggingface.co/collections/amd/instella-moe"
+        },
+        "manual_validated": false
+    },
+    {
+        "name": "SMELT",
+        "year": 2026,
+        "publication": {
+            "title": "SMELT: Scaling Laws for Compute-Matched MoE Looped Transformers",
+            "url": "https://arxiv.org/abs/2609.01343",
             "date_create": "2026-09-01"
         },
         "video": null,
@@ -15801,6 +15942,22 @@
         "manual_validated": false
     },
     {
+        "name": "Reflection Beam",
+        "year": 2026,
+        "publication": {
+            "title": "HuggingFace - Beam-1.0-501B-A23B",
+            "url": "https://huggingface.co/reflection/Beam-1.0-501B-A23B",
+            "date_create": "2026-10-07"
+        },
+        "video": null,
+        "code": null,
+        "weights": {
+            "title": "HuggingFace models",
+            "url": "https://huggingface.co/reflection/Beam-1.0-501B-A23B"
+        },
+        "manual_validated": false
+    },
+    {
         "name": "Muse Wonder",
         "year": 2026,
         "publication": {
@@ -15820,6 +15977,35 @@
             "title": "Gemini 4 Argon: Built to solve your hardest problems",
             "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon/",
             "date_create": "2026-10-13"
+        },
+        "video": null,
+        "code": null,
+        "weights": null,
+        "manual_validated": false
+    },
+    {
+        "name": "Ling 3.1 Flash",
+        "year": 2026,
+        "publication": {
+            "title": "Blog - Ling 3.1 Flash",
+            "url": "https://developer.ant-ling.com/zh-CN/blogs/ling-3.1-flash",
+            "date_create": "2026-10-13"
+        },
+        "video": null,
+        "code": null,
+        "weights": {
+            "title": "HuggingFace models",
+            "url": "https://huggingface.co/inclusionAI/Ling-3.1-flash"
+        },
+        "manual_validated": false
+    },
+    {
+        "name": "LatentLoop",
+        "year": 2026,
+        "publication": {
+            "title": "LatentLoop: Scaling Looped MoE Models with Asymmetric Compute Allocation",
+            "url": "https://arxiv.org/abs/2610.19975",
+            "date_create": "2026-10-14"
         },
         "video": null,
         "code": null,
@@ -15897,6 +16083,22 @@
         "manual_validated": false
     },
     {
+        "name": "Recursive Flint",
+        "year": 2026,
+        "publication": {
+            "title": "Blog - Recursive Flint",
+            "url": "https://recursive.com/updates/introducing-recursive-flint",
+            "date_create": "2026-10-18"
+        },
+        "video": null,
+        "code": null,
+        "weights": {
+            "title": "HuggingFace models",
+            "url": "https://huggingface.co/RecursiveSI/flint"
+        },
+        "manual_validated": false
+    },
+    {
         "name": "Mercury 3",
         "year": 2026,
         "publication": {
@@ -15952,6 +16154,86 @@
         "manual_validated": false
     },
     {
+        "name": "LFM3",
+        "year": 2026,
+        "publication": {
+            "title": "Blog - LFM3",
+            "url": "https://huggingface.co/blog/LiquidAI/lfm3",
+            "date_create": "2026-10-27"
+        },
+        "video": null,
+        "code": null,
+        "weights": {
+            "title": "HuggingFace models",
+            "url": "https://huggingface.co/LiquidAI/LFM3-1.7B"
+        },
+        "manual_validated": false
+    },
+    {
+        "name": "Dory1.0",
+        "year": 2026,
+        "publication": {
+            "title": "Dory1.0-4B: A Looped Normalized-GPT",
+            "url": "https://arxiv.org/abs/2611.03998",
+            "date_create": "2026-11-02"
+        },
+        "video": null,
+        "code": null,
+        "weights": {
+            "title": "HuggingFace models",
+            "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory1.0-4B-BF16"
+        },
+        "manual_validated": false
+    },
+    {
+        "name": "LongCat-2.5",
+        "year": 2026,
+        "publication": {
+            "title": "HuggingFace - LongCat-2.5",
+            "url": "https://huggingface.co/meituan-longcat/LongCat-2.5",
+            "date_create": "2026-11-04"
+        },
+        "video": null,
+        "code": null,
+        "weights": {
+            "title": "HuggingFace models",
+            "url": "https://huggingface.co/meituan-longcat/LongCat-2.5"
+        },
+        "manual_validated": false
+    },
+    {
+        "name": "Inkling 2 Small",
+        "year": 2026,
+        "publication": {
+            "title": "HuggingFace - Inkling-2-Small",
+            "url": "https://huggingface.co/thinkingmachines/Inkling-2-Small",
+            "date_create": "2026-11-05"
+        },
+        "video": null,
+        "code": null,
+        "weights": {
+            "title": "HuggingFace models",
+            "url": "https://huggingface.co/thinkingmachines/Inkling-2-Small"
+        },
+        "manual_validated": false
+    },
+    {
+        "name": "Inkling 2 Mini",
+        "year": 2026,
+        "publication": {
+            "title": "Blog - Inkling 2 Mini",
+            "url": "https://thinkingmachines.ai/news/inkling-2-mini/",
+            "date_create": "2026-11-20"
+        },
+        "video": null,
+        "code": null,
+        "weights": {
+            "title": "HuggingFace models",
+            "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini"
+        },
+        "manual_validated": false
+    },
+    {
         "name": "GLM-5.4",
         "year": 2026,
         "publication": {
@@ -15962,6 +16244,35 @@
         "video": null,
         "code": null,
         "weights": null,
+        "manual_validated": false
+    },
+    {
+        "name": "LoopTitan",
+        "year": 2026,
+        "publication": {
+            "title": "LoopTitan: What Does Parameter Revisit Buy a Mixture-of-Experts?",
+            "url": "https://arxiv.org/abs/2611.34821",
+            "date_create": "2026-11-25"
+        },
+        "video": null,
+        "code": null,
+        "weights": null,
+        "manual_validated": false
+    },
+    {
+        "name": "Amazon Ergo",
+        "year": 2026,
+        "publication": {
+            "title": "Blog - Amazon Ergo",
+            "url": "https://www.aboutamazon.com/amazon-ergo",
+            "date_create": "2026-12-01"
+        },
+        "video": null,
+        "code": null,
+        "weights": {
+            "title": "HuggingFace models",
+            "url": "https://huggingface.co/Amazon-FMR/Ergo"
+        },
         "manual_validated": false
     },
     {
@@ -15997,6 +16308,41 @@
             "url": "https://github.com/MiniMax-AI/MiniMax-M4"
         },
         "weights": null,
+        "manual_validated": false
+    },
+    {
+        "name": "Qwen4",
+        "year": 2026,
+        "publication": {
+            "title": "HuggingFace - Qwen4-35B-A3B",
+            "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+            "date_create": "2026-12-03"
+        },
+        "video": null,
+        "code": null,
+        "weights": {
+            "title": "HuggingFace models",
+            "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+        },
+        "manual_validated": false
+    },
+    {
+        "name": "DeepSeek V4.1 Flash-1214",
+        "year": 2026,
+        "publication": {
+            "title": "HuggingFace - DeepSeek-V4.1-Flash-1214",
+            "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+            "date_create": "2026-12-14"
+        },
+        "video": null,
+        "code": {
+            "title": "GitHub",
+            "url": "https://github.com/deepseek-ai/DeepInfer"
+        },
+        "weights": {
+            "title": "HuggingFace models",
+            "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+        },
         "manual_validated": false
     },
     {

@@ -3794,6 +3794,12 @@
   - Publication: [SmolLM2: When Smol Goes Big -- Data-Centric Training of a Small Language Model](https://arxiv.org/abs/2502.02737) (2025-02-04)
   - Model weights: [HuggingFace models](https://huggingface.co/HuggingFaceTB/SmolLM2-1.7B)
 
+- Huginn
+  - Year: 2025
+  - Publication: [Scaling up Test-Time Compute with Latent Reasoning: A Recurrent Depth Approach](https://arxiv.org/abs/2502.05171) (2025-02-07)
+  - Code: [GitHub](https://github.com/seal-rg/recurrent-pretraining)
+  - Model weights: [HuggingFace models](https://huggingface.co/tomg-group-umd/huginn-0125)
+
 - TransMLA
   - Year: 2025
   - Publication: [TransMLA: Multi-Head Latent Attention Is All You Need](https://arxiv.org/abs/2502.07864) (2025-02-11)
@@ -3821,6 +3827,10 @@
 - Claude 3.7 Sonnet
   - Year: 2025
   - Publication: [Blog - Claude 3.7 Sonnet](https://www.anthropic.com/news/claude-3-7-sonnet) (2025-02-24)
+
+- Looped Transformers (Latent Thoughts)
+  - Year: 2025
+  - Publication: [Reasoning with Latent Thoughts: On the Power of Looped Transformers](https://arxiv.org/abs/2502.17416) (2025-02-24)
 
 - Moonlight
   - Year: 2025
@@ -4139,6 +4149,10 @@
   - Code: [GitHub](https://github.com/MIT-MI/MEM1)
   - Model weights: [HuggingFace models](https://huggingface.co/Mem-Lab/Qwen2.5-7B-RL-RAG-Q2-EM-Release)
 
+- Virtual Logic Depth (VLD)
+  - Year: 2025
+  - Publication: [Beyond Parameters: Exploring Virtual Logic Depth for Scaling Laws](https://arxiv.org/abs/2506.18233) (2025-06-23)
+
 - DiffuCoder
   - Year: 2025
   - Publication: [DiffuCoder: Understanding and Improving Masked Diffusion Models for Code Generation](https://arxiv.org/abs/2506.20639) (2025-06-25)
@@ -4197,6 +4211,11 @@
 - SYNTHETIC-2
   - Year: 2025
   - Publication: [Blog - SYNTHETIC-2 Release: Four Million Collaboratively Generated Reasoning Traces](https://www.primeintellect.ai/blog/synthetic-2-release) (2025-07-10)
+
+- Mixture-of-Recursions (MoR)
+  - Year: 2025
+  - Publication: [Mixture-of-Recursions: Learning Dynamic Recursive Depths for Adaptive Token-Level Computation](https://arxiv.org/abs/2507.10524) (2025-07-14)
+  - Code: [GitHub](https://github.com/raymin0223/mixture_of_recursions)
 
 - HPLT v2 Monolingual Reference Models
   - Year: 2025
@@ -4640,6 +4659,11 @@
   - Year: 2026
   - Publication: [Introducing Muse Spark: Meta's Most Powerful Model Yet](https://about.fb.com/news/2026/04/introducing-muse-spark-meta-superintelligence-labs/) (2026-04-08)
 
+- Qwen3.6-35B-A3B
+  - Year: 2026
+  - Publication: [Blog - Qwen3.6-35B-A3B](https://www.alibabacloud.com/blog/603043) (2026-04-15)
+  - Model weights: [HuggingFace models](https://huggingface.co/Qwen/Qwen3.6-35B-A3B)
+
 - Ternary Bonsai
   - Year: 2026
   - Publication: [Blog - Ternary Bonsai](https://prismml.com/news/ternary-bonsai) (2026-04-16)
@@ -4726,6 +4750,11 @@
   - Publication: [Blog - Leanstral 1.5](https://mistral.ai/news/leanstral-1-5/) (2026-06-30)
   - Model weights: [HuggingFace models](https://huggingface.co/mistralai/Leanstral-1.5-119B-A6B)
 
+- Looped Transformers with parallel supervision on latents (LOTUS)
+  - Year: 2026
+  - Publication: [Bridging the Gap Between Latent and Explicit Reasoning with Looped Transformers](https://arxiv.org/abs/2606.31779) (2026-06-30)
+  - Code: [GitHub](https://github.com/yingfan-bot/lotus)
+
 - Hy3
   - Year: 2026
   - Publication: [README - Hy3 repository](https://github.com/Tencent-Hunyuan/Hy3/blob/b20268970234437e73665fdce202e574eda598f5/README.md) (2026-07-06)
@@ -4774,6 +4803,11 @@
 - Claude Opus 5
   - Year: 2026
   - Publication: [Claude Opus 5](https://www.anthropic.com/news/claude-opus-5) (2026-07-24)
+
+- Nanbeige4.2-3B
+  - Year: 2026
+  - Publication: [Nanbeige4.2-3B: Unlocking Agentic Capabilities in a Compact Model](https://arxiv.org/abs/2607.22083) (2026-07-24)
+  - Model weights: [HuggingFace models](https://huggingface.co/Nanbeige/Nanbeige4.2-3B)
 
 - DeepSeek V4 Flash-0731
   - Year: 2026
@@ -4859,6 +4893,16 @@
   - Year: 2026
   - Publication: [Introducing Claude Fable 5.1 and Claude Mythos 5.1](https://www.anthropic.com/claude-fable-and-mythos-5-1) (2026-09-01)
 
+- Instella-MoE
+  - Year: 2026
+  - Publication: [Instella-MoE Technical Report](https://arxiv.org/abs/2609.00791) (2026-09-01)
+  - Code: [GitHub](https://github.com/AMD-AGI/Instella-MoE)
+  - Model weights: [HuggingFace models](https://huggingface.co/collections/amd/instella-moe)
+
+- SMELT
+  - Year: 2026
+  - Publication: [SMELT: Scaling Laws for Compute-Matched MoE Looped Transformers](https://arxiv.org/abs/2609.01343) (2026-09-01)
+
 - Gemini 3.8 Flash
   - Year: 2026
   - Publication: [Introducing Gemini 3.8 Flash and 3.8 Flash Cyber](https://blog.google/innovation-and-ai/models-and-research/gemini-models/3-8-flash-and-3-8-flash-cyber/) (2026-09-02)
@@ -4942,6 +4986,11 @@
   - Year: 2026
   - Publication: [Introducing Claude Haiku 5.5](https://www.anthropic.com/news/claude-haiku-5-5) (2026-10-07)
 
+- Reflection Beam
+  - Year: 2026
+  - Publication: [HuggingFace - Beam-1.0-501B-A23B](https://huggingface.co/reflection/Beam-1.0-501B-A23B) (2026-10-07)
+  - Model weights: [HuggingFace models](https://huggingface.co/reflection/Beam-1.0-501B-A23B)
+
 - Muse Wonder
   - Year: 2026
   - Publication: [Muse Wonder: A Frontier Model For Personal & Professional AI Agents](https://research.meta.ai/blog/muse-wonder) (2026-10-12)
@@ -4949,6 +4998,15 @@
 - Gemini 4 Argon
   - Year: 2026
   - Publication: [Gemini 4 Argon: Built to solve your hardest problems](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon/) (2026-10-13)
+
+- Ling 3.1 Flash
+  - Year: 2026
+  - Publication: [Blog - Ling 3.1 Flash](https://developer.ant-ling.com/zh-CN/blogs/ling-3.1-flash) (2026-10-13)
+  - Model weights: [HuggingFace models](https://huggingface.co/inclusionAI/Ling-3.1-flash)
+
+- LatentLoop
+  - Year: 2026
+  - Publication: [LatentLoop: Scaling Looped MoE Models with Asymmetric Compute Allocation](https://arxiv.org/abs/2610.19975) (2026-10-14)
 
 - Muse Spark Open
   - Year: 2026
@@ -4972,6 +5030,11 @@
   - Publication: [DeepSeek-V4.1-Flash-1017: Wish-Driven Programming Made Real](https://api-docs.deepseek.com/news/news261017/) (2026-10-17)
   - Model weights: [HuggingFace models](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017)
 
+- Recursive Flint
+  - Year: 2026
+  - Publication: [Blog - Recursive Flint](https://recursive.com/updates/introducing-recursive-flint) (2026-10-18)
+  - Model weights: [HuggingFace models](https://huggingface.co/RecursiveSI/flint)
+
 - Mercury 3
   - Year: 2026
   - Publication: [Diffusion at Scale: Introducing Mercury 3](https://www.inceptionlabs.ai/blog/introducing-mercury-3) (2026-10-19)
@@ -4989,9 +5052,43 @@
   - Year: 2026
   - Publication: [Introducing GPT-6.1 Terra](https://openai.com/index/introducing-gpt-6-1-terra/) (2026-10-26)
 
+- LFM3
+  - Year: 2026
+  - Publication: [Blog - LFM3](https://huggingface.co/blog/LiquidAI/lfm3) (2026-10-27)
+  - Model weights: [HuggingFace models](https://huggingface.co/LiquidAI/LFM3-1.7B)
+
+- Dory1.0
+  - Year: 2026
+  - Publication: [Dory1.0-4B: A Looped Normalized-GPT](https://arxiv.org/abs/2611.03998) (2026-11-02)
+  - Model weights: [HuggingFace models](https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory1.0-4B-BF16)
+
+- LongCat-2.5
+  - Year: 2026
+  - Publication: [HuggingFace - LongCat-2.5](https://huggingface.co/meituan-longcat/LongCat-2.5) (2026-11-04)
+  - Model weights: [HuggingFace models](https://huggingface.co/meituan-longcat/LongCat-2.5)
+
+- Inkling 2 Small
+  - Year: 2026
+  - Publication: [HuggingFace - Inkling-2-Small](https://huggingface.co/thinkingmachines/Inkling-2-Small) (2026-11-05)
+  - Model weights: [HuggingFace models](https://huggingface.co/thinkingmachines/Inkling-2-Small)
+
+- Inkling 2 Mini
+  - Year: 2026
+  - Publication: [Blog - Inkling 2 Mini](https://thinkingmachines.ai/news/inkling-2-mini/) (2026-11-20)
+  - Model weights: [HuggingFace models](https://huggingface.co/thinkingmachines/Inkling-2-Mini)
+
 - GLM-5.4
   - Year: 2026
   - Publication: [Blog - GLM-5.4](https://z.ai/blog/glm-5.4) (2026-11-23)
+
+- LoopTitan
+  - Year: 2026
+  - Publication: [LoopTitan: What Does Parameter Revisit Buy a Mixture-of-Experts?](https://arxiv.org/abs/2611.34821) (2026-11-25)
+
+- Amazon Ergo
+  - Year: 2026
+  - Publication: [Blog - Amazon Ergo](https://www.aboutamazon.com/amazon-ergo) (2026-12-01)
+  - Model weights: [HuggingFace models](https://huggingface.co/Amazon-FMR/Ergo)
 
 - Prelude 9B
   - Year: 2026
@@ -5003,6 +5100,17 @@
   - Year: 2026
   - Publication: [Blog - MiniMax M4](https://www.minimax.io/blog/m4) (2026-12-03)
   - Code: [GitHub](https://github.com/MiniMax-AI/MiniMax-M4)
+
+- Qwen4
+  - Year: 2026
+  - Publication: [HuggingFace - Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) (2026-12-03)
+  - Model weights: [HuggingFace models](https://huggingface.co/Qwen/Qwen4-35B-A3B)
+
+- DeepSeek V4.1 Flash-1214
+  - Year: 2026
+  - Publication: [HuggingFace - DeepSeek-V4.1-Flash-1214](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) (2026-12-14)
+  - Code: [GitHub](https://github.com/deepseek-ai/DeepInfer)
+  - Model weights: [HuggingFace models](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214)
 
 - Mistral 5
   - Year: 2026
