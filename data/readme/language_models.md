@@ -5003,3 +5003,8 @@
   - Year: 2026
   - Publication: [Blog - MiniMax M4](https://www.minimax.io/blog/m4) (2026-12-03)
   - Code: [GitHub](https://github.com/MiniMax-AI/MiniMax-M4)
+
+- Mistral 5
+  - Year: 2026
+  - Publication: [Blog - Mistral 5](https://mistral.ai/news/mistral-5/) (2026-12-17)
+  - Model weights: [HuggingFace models](https://huggingface.co/collections/mistralai/mistral-5)

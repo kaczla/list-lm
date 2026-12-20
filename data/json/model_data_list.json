@@ -15998,5 +15998,21 @@
         },
         "weights": null,
         "manual_validated": false
+    },
+    {
+        "name": "Mistral 5",
+        "year": 2026,
+        "publication": {
+            "title": "Blog - Mistral 5",
+            "url": "https://mistral.ai/news/mistral-5/",
+            "date_create": "2026-12-17"
+        },
+        "video": null,
+        "code": null,
+        "weights": {
+            "title": "HuggingFace models",
+            "url": "https://huggingface.co/collections/mistralai/mistral-5"
+        },
+        "manual_validated": false
     }
 ]
